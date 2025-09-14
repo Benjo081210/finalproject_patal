@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Freedom Chasers - Home</title>
+  <style>
+   
+    body {
+      background-image: url("working together.jpg"); 
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      color: #222;
+    }
+
+    /* Navbar (green) */
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 12px 24px;
+      background: rgba(34,124,34,0.96); 
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: white;
+      text-decoration: none;
+    }
+    .brand img { width: 48px; height: 48px; border-radius: 8px; display:block; }
+    .brand h1 { font-size: 1.15rem; margin: 0; color: white; }
+    .navlinks { list-style: none; display:flex; gap:18px; margin:0; padding:0; align-items:center; }
+    .navlinks a { color: white; text-decoration: none; font-weight:600; }
+    .navlinks a:hover { color: #c8e6c9; text-decoration: underline; }
+
+    /* Main content card */
+    .container {
+      max-width: 940px;
+      margin: 36px auto;
+      background: rgba(255,255,255,0.96);
+      padding: 22px;
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(12,12,12,0.08);
+    }
+
+    h1, h2, h3 { color: #0b5f2a; }
+    p { line-height:1.6; margin:10px 0; }
+
+    /* Gallery */
+    .gallery { display:grid; grid-template-columns: repeat(3, 1fr); gap:12px; margin-top:12px; }
+    .gallery img { width:100%; height:160px; object-fit:cover; border-radius:8px; }
+
+    /* Table */
+    table { width:100%; border-collapse: collapse; margin-top:18px; }
+    th, td { padding:10px; border:1px solid #0b5f2a; text-align:left; }
+    th { background:#0b5f2a; color:#fff; }
+
+    /* CTA box */
+    .cta { background:#f0fbf0; border:1px solid #cfead0; padding:14px; border-radius:8px; margin-top:18px; }
+
+    /* Footer */
+    footer { text-align:center; margin:18px 0; color:#444; font-size:0.95rem; }
+    @media (max-width:720px) {
+      .gallery { grid-template-columns: repeat(1, 1fr); }
+      .brand h1 { font-size:1rem; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar with logo -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <a class="brand" href="index.html">
+      <!-- same logo as requested -->
+      <img src="https://img.icons8.com/fluency/96/handshake.png" alt="Freedom Chasers logo - hands joining" />
+      <div>
+        <h1 style="margin:0">Freedom Chasers</h1>
+        <div style="font-size:0.78rem; color:rgba(255,255,255,0.92); margin-top:2px">Breaking the cycle of poverty</div>
+      </div>
+    </a>
+
+    <ul class="navlinks" role="menubar">
+      <li role="none"><a role="menuitem" href="FINAL1.html">Home</a></li>
+      <li role="none"><a role="menuitem" href="FINAL2.html">About Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main card -->
+  <main class="container">
+    <h2>The Problem</h2>
+    <p>
+      Our advocacy focuses on poverty raising awareness of the struggles of poor families and supporting opportunities that can improve their lives.
+      In <strong>2025</strong>, about <strong>808 million people</strong>, or <strong>9.9% of the global population</strong>, continued to live in extreme poverty,
+      with the most severe cases in Sub-Saharan Africa and large numbers in South Asia (United Nations, 2025; World Bank, 2025; Global Climate Review, 2025).
+    </p>
+    <p>
+      Similarly, in the Philippines, <strong>15.5%</strong> of the population around <strong>17.5 million people</strong> were living in poverty in 2023,
+      including millions of households and individuals facing food insecurity, with the highest rates in Zamboanga Peninsula and the lowest in Metro Manila
+      (Philippine Statistics Authority, 2023; Philippine News Agency, 2024).
+    </p>
+
+    <h3>Poverty Statistics</h3>
+    <table aria-describedby="table-caption">
+      <caption id="table-caption" style="caption-side:bottom; text-align:left; font-size:0.92rem; padding-top:8px;">Sources: UN (2025), World Bank (2025), PSA (2023)</caption>
+      <thead>
+        <tr>
+          <th>Area</th>
+          <th>People in Poverty</th>
+          <th>Rate / Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Global (2025)</td>
+          <td>~808 million</td>
+          <td>9.9% of world population; concentrated in Sub-Saharan Africa & South Asia</td>
+        </tr>
+        <tr>
+          <td>Philippines (2023)</td>
+          <td>~17.5 million</td>
+          <td>15.5%; highest in Zamboanga Peninsula; lowest in Metro Manila</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>What Is Being Done in the Philippines?</h3>
+    <p>
+      The government, led by the Department of Social Welfare and Development (DSWD), uses a “whole-of-society” approach working with agencies,
+      private groups, LGUs, and communities. Key efforts include:
+    </p>
+    <ul>
+      <li><strong>4Ps (Pantawid Pamilyang Pilipino Program):</strong> conditional cash transfers supporting children’s education and health.</li>
+      <li><strong>Walang Gutom:</strong> food assistance and nutrition support for severely food-insecure families.</li>
+      <li><strong>Jobs & Livelihood Fairs:</strong> connecting jobseekers with employers and skills training toward self-sufficiency.</li>
+    </ul>
+
+    <h3>Where We Come In — Purpose of This Page</h3>
+    <p>
+      Freedom Chasers informs and mobilizes students and community members to take simple, consistent actions that reduce poverty’s impact:
+      responsible giving, volunteering, sharing opportunities, and supporting livelihoods. We also collect and share local resources (scholarships,
+      feeding drives, job fairs) so families can access help faster.
+    </p>
+
+    <h3>Gallery </h3>
+    <div class="gallery" aria-hidden="false">
+      <figure>
+        <img src="community.jpg" alt="Volunteers organizing a community pantry" />
+        <figcaption style="font-size:0.85rem; color:#444; margin-top:6px;">Community pantry </figcaption>
+      </figure>
+      <figure>
+        <img src="child school supplies.jpg" alt="Child receiving school supplies" />
+        <figcaption style="font-size:0.85rem; color:#444; margin-top:6px;">School support</figcaption>
+      </figure>
+      <figure>
+        <img src="livelihood training.jpg" alt="Parents learning livelihood skills" />
+        <figcaption style="font-size:0.85rem; color:#444; margin-top:6px;">Livelihood training</figcaption>
+      </figure>
+    </div>
+
+    <div class="cta" role="region" aria-label="Call to action">
+      <h3>Join the Movement!</h3>
+      <p><strong>Small steps, big impact.</strong> Reduce wasteful spending, donate responsibly, volunteer locally, and share job or scholarship postings.
+        Example actions:</p>
+      <ul>
+        <li>Bring 2 canned goods or 1 kg rice to the next community pantry.</li>
+        <li>Set aside ₱20/week for a class donation fund to buy school supplies.</li>
+        <li>Spend 1 hour/month helping with a feeding or tutoring program.</li>
+      </ul>
+    </div>
+
+    <section aria-labelledby="sources">
+      <h3 id="sources">Sources (Text & Data)</h3>
+      <ul>
+        <li>United Nations (2025); World Bank (2025); Global Climate Review (2025) – global extreme poverty estimates.</li>
+        <li>Philippine Statistics Authority (2023); Philippine News Agency (2024) – Philippine poverty incidence and regional notes.</li>
+        <li>Department of Social Welfare and Development (2025) – 4Ps, Walang Gutom, and job/livelihood initiatives.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Freedom Chasers PH • A student advocacy project
+  </footer>
+</body>
+</html>
